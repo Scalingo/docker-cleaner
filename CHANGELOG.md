@@ -2,6 +2,8 @@
 
 ## To Be Released
 
+* fix(ci): Drop legacy Docker compatibility overrides
+
 ## v1.0.3
 
 * chore(deps): various updates
