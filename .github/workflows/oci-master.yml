@@ -31,6 +31,3 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: scalingo/sc-docker-cleaner:${{ github.ref_name }}
-          # For compat with old Docker versions
-          provenance: false
-          outputs: type=registry,oci-mediatypes=false

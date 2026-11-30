@@ -35,9 +35,6 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: scalingo/sc-docker-cleaner:latest
-          # For compat with old Docker versions
-          provenance: false
-          outputs: type=registry,oci-mediatypes=false
 
       - name: "Build and push Docker image - release tag"
         uses: docker/build-push-action@v7
@@ -46,6 +43,3 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: scalingo/sc-docker-cleaner:${{ steps.vars.outputs.tag }}
-          # For compat with old Docker versions
-          provenance: false
-          outputs: type=registry,oci-mediatypes=false
